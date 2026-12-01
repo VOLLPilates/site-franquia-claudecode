@@ -1,0 +1,94 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T13:47:06.775Z",
+        "reason": "Source wireframe specifies a mint left border for the section 4 cards; user requested an exact reproduction."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T13:47:08.270Z",
+        "reason": "The wireframe CSS provides insets and clamp-based padding for these cards and containers; detector misses those authored values."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "obrigado/index.html"
+        ],
+        "createdAt": "2026-12-01T13:47:09.773Z",
+        "reason": "The wireframe CSS provides clamp-based agenda padding, calendar sizing, and footer insets; detector misses those authored values."
+      },
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-01T13:47:11.376Z",
+        "reason": "The source wireframes explicitly specify Montserrat for headings and controls."
+      },
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "createdAt": "2026-12-01T13:47:12.853Z",
+        "reason": "The source wireframes explicitly specify Open Sans for body copy."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html",
+          "obrigado/index.html"
+        ],
+        "createdAt": "2026-12-01T14:18:37.219Z",
+        "reason": "The source wireframes specify these brand color combinations; the user requested an exact reproduction."
+      },
+      {
+        "rule": "gray-on-color",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T14:18:55.218Z",
+        "reason": "The source wireframe specifies this subdued source-note color over the market gradient; the user requested an exact reproduction."
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "obrigado/index.html"
+        ],
+        "createdAt": "2026-12-01T14:18:56.833Z",
+        "reason": "The source wireframe specifies a near-opaque green photo overlay on the thank-you page; the user requested an exact reproduction."
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html",
+          "obrigado/index.html"
+        ],
+        "createdAt": "2026-12-01T14:18:58.382Z",
+        "reason": "The source wireframes define these brand-colored card shadows; the user requested an exact reproduction."
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T14:24:19.233Z",
+        "reason": "The source wireframe specifies the pulsing pill dot, and the user explicitly requested exact wireframe reproduction."
+      }
+    ]
+  }
+}

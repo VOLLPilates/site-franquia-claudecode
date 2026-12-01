@@ -1,0 +1,34 @@
+Pacote Web - Masterclass de Franquias (09/12, 20h, Zoom)
+
+PÁGINAS (abrir no navegador; cada faixa traz as especificações)
+- wireframe-captacao-masterclass.html: página de captação
+- wireframe-obrigado-masterclass.html: página de obrigado
+
+FOTOS USADAS (pasta fotos/)
+Captação:
+- studio-1.png, studio-2.png, studio-3.png, recepcao.png, fachada.png: fundos e faixas de Studio
+- rafael-bracos-cruzados.png: foto do Rafael na faixa "Quem conduz"
+Obrigado:
+- studio-3-recorte-obrigado.jpg: foto principal (sem letreiro da marca)
+- studio-1.png: fundo
+Extras:
+- rafael-recorte.png e rafael-recorte-limpo.png: Rafael sem fundo, se precisarem
+- capa-grupo-whatsapp-masterclass.png: capa do grupo de WhatsApp
+Exportar fotos em WebP, até 1920 px de largura e cerca de 250 KB cada.
+
+LOGOS (pasta logos/)
+- logo-voll-branco.png: sobre fundo escuro
+- logo-voll-pilates-studios-horizontal.png: rodapé
+
+FONTES (Google Fonts)
+- Montserrat 500 a 900 (títulos em caixa alta, 900)
+- Open Sans 400, 600 e 700 (textos)
+
+CORES
+- #0E4A40 verde profundo (fundo)
+- #349980 verde
+- #7DE2C7 verde-menta (destaques)
+- #4D4D4D cinza do logo
+
+NÚMEROS OFICIAIS (COF, nov/2026)
+17 anos · +240 unidades na rede (218 inaugurados e 23 em implantação) · 27 estados
