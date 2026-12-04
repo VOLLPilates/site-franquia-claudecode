@@ -12,7 +12,7 @@ window.MASTERCLASS_CONFIG = {
   formRedirectParam: "",
   formSuccessRedirectUrl: "http://franquiadepilates.com.br/masterclass/obrigado/",
 
-  whatsappGroupUrl: "https://chat.whatsapp.com/BC1qZ9HTuG191IQovjZlaj",
+  whatsappGroupUrl: "https://chat.whatsapp.com/KQlmry40l06HNr60DKwfzX",
   metaPixelId: "",
   ga4MeasurementId: ""
 };
